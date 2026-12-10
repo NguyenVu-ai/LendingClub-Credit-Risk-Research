@@ -1,0 +1,13 @@
+LENDINGCLUB MODEL RUN
+Selected model: XGBoost_baseline
+Validation AP: 0.43842
+Test PR-AUC/AP: 0.37854
+Test ROC-AUC: 0.71346
+Test F1: 0.44180
+Test precision: 0.33065
+Test recall: 0.66550
+Test Brier: 0.20743
+Test log-loss: 0.59924
+Threshold (chosen on validation): 0.480
+Rows: train=104826, validation=23144, test=22030
+Elapsed seconds: 126.8

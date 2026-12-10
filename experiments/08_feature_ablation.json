@@ -1,0 +1,35 @@
+[
+  {
+    "feature_set": "full",
+    "n_features": 54,
+    "threshold": 0.4799999999999999,
+    "validation_average_precision": 0.4384197274091589,
+    "validation_roc_auc": 0.7073564451375194,
+    "test_average_precision": 0.3785404509016291,
+    "test_roc_auc": 0.7134640755323296,
+    "delta_test_roc_auc_vs_full": 0.0,
+    "delta_test_ap_vs_full": 0.0
+  },
+  {
+    "feature_set": "no_pricing_features",
+    "n_features": 51,
+    "threshold": 0.43999999999999995,
+    "validation_average_precision": 0.4315414739667596,
+    "validation_roc_auc": 0.7022265579147029,
+    "test_average_precision": 0.36984443735868866,
+    "test_roc_auc": 0.7047587660718917,
+    "delta_test_roc_auc_vs_full": -0.008705309460437904,
+    "delta_test_ap_vs_full": -0.008696013542940417
+  },
+  {
+    "feature_set": "pricing_features_only",
+    "n_features": 3,
+    "threshold": 0.4799999999999999,
+    "validation_average_precision": 0.3811252000480386,
+    "validation_roc_auc": 0.659784271480716,
+    "test_average_precision": 0.3249981044902009,
+    "test_roc_auc": 0.6769768461759509,
+    "delta_test_roc_auc_vs_full": -0.036487229356378714,
+    "delta_test_ap_vs_full": -0.05354234641142819
+  }
+]

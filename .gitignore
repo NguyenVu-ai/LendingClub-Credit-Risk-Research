@@ -1,0 +1,32 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+.DS_Store
+data/raw/*.csv
+data/interim/*
+data/processed/*
+models/**/*.joblib
+logs/*.log
+data/raw/smoke_test_synthetic.csv
+data/processed/*.parquet
+data/external/*.csv
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Additional Python cache
+*.pyo
+
+# Additional model artifacts
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.pt
+*.pth
+# Exclude row-level test predictions
+reports/tables/test_predictions_and_errors.csv
